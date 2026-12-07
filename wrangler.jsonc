@@ -1,0 +1,9 @@
+{
+  // Literary Clock: a static site (public/) served by Cloudflare, no server code.
+  // Live at https://literary-clock.reuter.casa (Cloudflare creates the DNS record and certificate).
+  "name": "literary-clock",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "literary-clock.reuter.casa", "custom_domain": true }],
+  "workers_dev": true
+}

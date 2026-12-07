@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Literary Clock</title>
+<meta name="description" content="A clock that tells the time with a line from a book, every minute of the day.">
+<meta name="theme-color" content="#f3f0e8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f3f0e8;
+    --ink: #1b1a17;
+    --muted: #6d6a62;
+    --rule: #cfcabd;
+  }
+  :root[data-theme="dark"] {
+    --paper: #151513;
+    --ink: #e9e5da;
+    --muted: #8d897f;
+    --rule: #3a3833;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Literata", Georgia, "Times New Roman", serif;
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+    cursor: default;
+    user-select: none;
+  }
+  main {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: max(6vh, 28px) max(7vw, 24px);
+  }
+  #stage {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  #quote {
+    margin: 0;
+    line-height: 1.32;
+    font-weight: 400;
+    white-space: pre-line;
+    text-wrap: pretty;
+    hyphens: manual;
+  }
+  #quote strong { font-weight: 700; }
+  #cite {
+    margin-top: 1.1em;
+    font-size: clamp(14px, 2.8vmin, 30px);
+    color: var(--muted);
+    text-align: right;
+  }
+  #cite::before { content: "— "; }
+  #cite cite { font-style: italic; }
+  #cite:empty { display: none; }
+
+  /* Settings: hidden until the pointer moves or the corner is tapped. */
+  #controls {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 6px;
+    opacity: 0;
+    transition: opacity .4s;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 13px;
+  }
+  body.awake #controls { opacity: 1; }
+  #controls button {
+    font: inherit;
+    color: var(--muted);
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 6px 12px;
+    cursor: pointer;
+  }
+  #controls button:hover { color: var(--ink); border-color: var(--muted); }
+  #controls button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink); }
+  #credit {
+    position: fixed;
+    left: 12px;
+    bottom: 10px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 11px;
+    color: var(--muted);
+    opacity: 0;
+    transition: opacity .4s;
+  }
+  body.awake #credit { opacity: 1; }
+  #credit a { color: inherit; }
+  @media (max-width: 480px) {
+    #controls { left: 12px; justify-content: flex-end; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div id="stage">
+    <blockquote id="quote">…</blockquote>
+    <div id="cite"></div>
+  </div>
+</main>
+
+<div id="controls">
+  <button id="next" title="Another quote for this minute (or tap the page)">Another</button>
+  <button id="mature" aria-pressed="false" title="Include quotes marked as mature">Mature quotes</button>
+  <button id="theme" title="Switch light / dark">Dark</button>
+  <button id="full" title="Full screen">Full screen</button>
+</div>
+<div id="credit">Quotes from <a href="https://github.com/JohannesNE/literature-clock" target="_blank" rel="noopener">literature-clock</a> (CC BY-NC-SA), originally collected by <a href="https://www.theguardian.com/books/booksblog/2011/apr/21/literary-clock" target="_blank" rel="noopener">Guardian readers</a>.</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const quoteEl = $("quote"), citeEl = $("cite"), stage = $("stage");
+  const params = new URLSearchParams(location.search);
+
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+  };
+
+  // ?time=HH:MM pins the clock to one minute (handy for testing and screenshots).
+  const pinned = /^\d{2}:\d{2}$/.test(params.get("time") || "") ? params.get("time") : null;
+  let mature = params.has("mature") ? params.get("mature") === "1" : store.get("mature") === "1";
+  let theme = params.get("theme") || store.get("theme") ||
+    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+
+  let quotes = null;
+  let currentKey = null;
+  let offset = 0; // bumped by "Another"
+
+  function applyTheme() {
+    document.documentElement.dataset.theme = theme;
+    $("theme").textContent = theme === "dark" ? "Light" : "Dark";
+    document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#151513" : "#f3f0e8";
+  }
+  function applyMature() { $("mature").setAttribute("aria-pressed", String(mature)); }
+
+  function nowKey() {
+    if (pinned) return pinned;
+    const d = new Date();
+    return String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
+  }
+
+  // Same quote all minute long (and on reload); changes from day to day.
+  function pick(list, key) {
+    const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+    let h = day * 31 + Number(key.replace(":", ""));
+    h = Math.abs((h * 2654435761) | 0);
+    return list[(h + offset) % list.length];
+  }
+
+  function spokenTime(key) {
+    let [h, m] = key.split(":").map(Number);
+    const ampm = h < 12 ? "in the morning" : h < 18 ? "in the afternoon" : "in the evening";
+    const h12 = h % 12 || 12;
+    return `It is ${h12}:${String(m).padStart(2, "0")} ${ampm}.`;
+  }
+
+  function render() {
+    const key = nowKey();
+    if (key !== currentKey) { offset = 0; currentKey = key; }
+    const all = (quotes && quotes[key]) || [];
+    const list = mature ? all : all.filter((q) => !q[4]);
+    const usable = list.length ? list : all;
+
+    quoteEl.textContent = "";
+    if (!usable.length) {
+      // Eight minutes of the day have no quote in the collection.
+      const strong = document.createElement("strong");
+      strong.textContent = spokenTime(key);
+      quoteEl.append(strong, "\nNo book in the collection mentions this minute — yet.");
+      citeEl.textContent = "";
+      fit();
+      return;
+    }
+    const [text, phrase, title, author] = pick(usable, key);
+    const i = text.toLowerCase().indexOf(phrase.toLowerCase());
+    if (i >= 0) {
+      const strong = document.createElement("strong");
+      strong.textContent = text.slice(i, i + phrase.length);
+      quoteEl.append(text.slice(0, i), strong, text.slice(i + phrase.length));
+    } else {
+      quoteEl.textContent = text;
+    }
+    citeEl.textContent = "";
+    const c = document.createElement("cite");
+    c.textContent = title;
+    citeEl.append(c, ", " + author);
+    fit();
+  }
+
+  // Largest font size at which the quote and citation still fit the stage.
+  function fit() {
+    const maxH = stage.clientHeight, maxW = stage.clientWidth;
+    let lo = 12, hi = Math.min(140, maxW / 6);
+    while (hi - lo > 0.5) {
+      const mid = (lo + hi) / 2;
+      quoteEl.style.fontSize = mid + "px";
+      const tooBig = stage.scrollHeight > maxH || quoteEl.scrollWidth > maxW;
+      if (tooBig) hi = mid; else lo = mid;
+    }
+    quoteEl.style.fontSize = lo + "px";
+  }
+
+  function scheduleTick() {
+    const ms = 60000 - (Date.now() % 60000) + 50;
+    setTimeout(() => { render(); scheduleTick(); }, ms);
+  }
+
+  // Controls fade in on pointer movement, out after a few seconds.
+  let idle;
+  function wake() {
+    document.body.classList.add("awake");
+    clearTimeout(idle);
+    idle = setTimeout(() => document.body.classList.remove("awake"), 3000);
+  }
+  addEventListener("mousemove", wake);
+  addEventListener("touchstart", wake, { passive: true });
+
+  $("next").onclick = (e) => { e.stopPropagation(); offset++; render(); };
+  $("mature").onclick = (e) => {
+    e.stopPropagation(); mature = !mature; store.set("mature", mature ? "1" : "0"); applyMature(); offset = 0; render();
+  };
+  $("theme").onclick = (e) => {
+    e.stopPropagation(); theme = theme === "dark" ? "light" : "dark"; store.set("theme", theme); applyTheme();
+  };
+  $("full").onclick = async (e) => {
+    e.stopPropagation();
+    if (document.fullscreenElement) document.exitFullscreen();
+    else await document.documentElement.requestFullscreen?.().catch(() => {});
+  };
+  document.querySelector("main").addEventListener("click", () => { offset++; render(); });
+
+  // Keep a tablet/phone screen on while the clock is showing.
+  async function keepAwake() {
+    try { if ("wakeLock" in navigator && document.visibilityState === "visible") await navigator.wakeLock.request("screen"); } catch {}
+  }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { render(); keepAwake(); } });
+
+  let resizeTimer;
+  addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(fit, 100); });
+
+  applyTheme();
+  applyMature();
+  fetch("quotes.json")
+    .then((r) => r.json())
+    .then((data) => {
+      quotes = data;
+      (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { render(); scheduleTick(); keepAwake(); });
+    })
+    .catch(() => { quoteEl.textContent = "Couldn't load the quotes. Try reloading."; });
+})();
+</script>
+</body>
+</html>
