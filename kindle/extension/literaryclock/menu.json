@@ -1,0 +1,548 @@
+{
+ "items": [
+  {
+   "name": "Literary Clock",
+   "priority": -10,
+   "items": [
+    {
+     "name": "Start clock",
+     "priority": 1,
+     "action": "/bin/sh",
+     "params": "/mnt/us/extensions/literaryclock/bin/start.sh",
+     "exitmenu": true
+    },
+    {
+     "name": "Stop clock",
+     "priority": 2,
+     "action": "/bin/sh",
+     "params": "/mnt/us/extensions/literaryclock/bin/stop.sh"
+    },
+    {
+     "name": "Sync time now",
+     "priority": 3,
+     "action": "/bin/sh",
+     "params": "/mnt/us/extensions/literaryclock/bin/syncnow.sh",
+     "exitmenu": true
+    },
+    {
+     "name": "Set time",
+     "priority": 4,
+     "items": [
+      {
+       "name": "1. Hour",
+       "priority": 1,
+       "items": [
+        {
+         "name": "12 a.m.",
+         "priority": 1,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 00"
+        },
+        {
+         "name": "1 a.m.",
+         "priority": 2,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 01"
+        },
+        {
+         "name": "2 a.m.",
+         "priority": 3,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 02"
+        },
+        {
+         "name": "3 a.m.",
+         "priority": 4,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 03"
+        },
+        {
+         "name": "4 a.m.",
+         "priority": 5,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 04"
+        },
+        {
+         "name": "5 a.m.",
+         "priority": 6,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 05"
+        },
+        {
+         "name": "6 a.m.",
+         "priority": 7,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 06"
+        },
+        {
+         "name": "7 a.m.",
+         "priority": 8,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 07"
+        },
+        {
+         "name": "8 a.m.",
+         "priority": 9,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 08"
+        },
+        {
+         "name": "9 a.m.",
+         "priority": 10,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 09"
+        },
+        {
+         "name": "10 a.m.",
+         "priority": 11,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 10"
+        },
+        {
+         "name": "11 a.m.",
+         "priority": 12,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 11"
+        },
+        {
+         "name": "12 p.m.",
+         "priority": 13,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 12"
+        },
+        {
+         "name": "1 p.m.",
+         "priority": 14,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 13"
+        },
+        {
+         "name": "2 p.m.",
+         "priority": 15,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 14"
+        },
+        {
+         "name": "3 p.m.",
+         "priority": 16,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 15"
+        },
+        {
+         "name": "4 p.m.",
+         "priority": 17,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 16"
+        },
+        {
+         "name": "5 p.m.",
+         "priority": 18,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 17"
+        },
+        {
+         "name": "6 p.m.",
+         "priority": 19,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 18"
+        },
+        {
+         "name": "7 p.m.",
+         "priority": 20,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 19"
+        },
+        {
+         "name": "8 p.m.",
+         "priority": 21,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 20"
+        },
+        {
+         "name": "9 p.m.",
+         "priority": 22,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 21"
+        },
+        {
+         "name": "10 p.m.",
+         "priority": 23,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 22"
+        },
+        {
+         "name": "11 p.m.",
+         "priority": 24,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh hour 23"
+        }
+       ]
+      },
+      {
+       "name": "2. Minute (tap as it starts)",
+       "priority": 2,
+       "items": [
+        {
+         "name": ":00",
+         "priority": 1,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 00"
+        },
+        {
+         "name": ":05",
+         "priority": 6,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 05"
+        },
+        {
+         "name": ":10",
+         "priority": 11,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 10"
+        },
+        {
+         "name": ":15",
+         "priority": 16,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 15"
+        },
+        {
+         "name": ":20",
+         "priority": 21,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 20"
+        },
+        {
+         "name": ":25",
+         "priority": 26,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 25"
+        },
+        {
+         "name": ":30",
+         "priority": 31,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 30"
+        },
+        {
+         "name": ":35",
+         "priority": 36,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 35"
+        },
+        {
+         "name": ":40",
+         "priority": 41,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 40"
+        },
+        {
+         "name": ":45",
+         "priority": 46,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 45"
+        },
+        {
+         "name": ":50",
+         "priority": 51,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 50"
+        },
+        {
+         "name": ":55",
+         "priority": 56,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh minute 55"
+        }
+       ]
+      },
+      {
+       "name": "Month",
+       "priority": 3,
+       "items": [
+        {
+         "name": "January",
+         "priority": 1,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 01"
+        },
+        {
+         "name": "February",
+         "priority": 2,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 02"
+        },
+        {
+         "name": "March",
+         "priority": 3,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 03"
+        },
+        {
+         "name": "April",
+         "priority": 4,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 04"
+        },
+        {
+         "name": "May",
+         "priority": 5,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 05"
+        },
+        {
+         "name": "June",
+         "priority": 6,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 06"
+        },
+        {
+         "name": "July",
+         "priority": 7,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 07"
+        },
+        {
+         "name": "August",
+         "priority": 8,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 08"
+        },
+        {
+         "name": "September",
+         "priority": 9,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 09"
+        },
+        {
+         "name": "October",
+         "priority": 10,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 10"
+        },
+        {
+         "name": "November",
+         "priority": 11,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 11"
+        },
+        {
+         "name": "December",
+         "priority": 12,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh month 12"
+        }
+       ]
+      },
+      {
+       "name": "Day",
+       "priority": 4,
+       "items": [
+        {
+         "name": "1",
+         "priority": 1,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 01"
+        },
+        {
+         "name": "2",
+         "priority": 2,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 02"
+        },
+        {
+         "name": "3",
+         "priority": 3,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 03"
+        },
+        {
+         "name": "4",
+         "priority": 4,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 04"
+        },
+        {
+         "name": "5",
+         "priority": 5,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 05"
+        },
+        {
+         "name": "6",
+         "priority": 6,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 06"
+        },
+        {
+         "name": "7",
+         "priority": 7,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 07"
+        },
+        {
+         "name": "8",
+         "priority": 8,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 08"
+        },
+        {
+         "name": "9",
+         "priority": 9,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 09"
+        },
+        {
+         "name": "10",
+         "priority": 10,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 10"
+        },
+        {
+         "name": "11",
+         "priority": 11,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 11"
+        },
+        {
+         "name": "12",
+         "priority": 12,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 12"
+        },
+        {
+         "name": "13",
+         "priority": 13,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 13"
+        },
+        {
+         "name": "14",
+         "priority": 14,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 14"
+        },
+        {
+         "name": "15",
+         "priority": 15,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 15"
+        },
+        {
+         "name": "16",
+         "priority": 16,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 16"
+        },
+        {
+         "name": "17",
+         "priority": 17,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 17"
+        },
+        {
+         "name": "18",
+         "priority": 18,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 18"
+        },
+        {
+         "name": "19",
+         "priority": 19,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 19"
+        },
+        {
+         "name": "20",
+         "priority": 20,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 20"
+        },
+        {
+         "name": "21",
+         "priority": 21,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 21"
+        },
+        {
+         "name": "22",
+         "priority": 22,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 22"
+        },
+        {
+         "name": "23",
+         "priority": 23,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 23"
+        },
+        {
+         "name": "24",
+         "priority": 24,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 24"
+        },
+        {
+         "name": "25",
+         "priority": 25,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 25"
+        },
+        {
+         "name": "26",
+         "priority": 26,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 26"
+        },
+        {
+         "name": "27",
+         "priority": 27,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 27"
+        },
+        {
+         "name": "28",
+         "priority": 28,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 28"
+        },
+        {
+         "name": "29",
+         "priority": 29,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 29"
+        },
+        {
+         "name": "30",
+         "priority": 30,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 30"
+        },
+        {
+         "name": "31",
+         "priority": 31,
+         "action": "/bin/sh",
+         "params": "/mnt/us/extensions/literaryclock/bin/settime.sh day 31"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Check time",
+     "priority": 5,
+     "action": "/bin/sh",
+     "params": "/mnt/us/extensions/literaryclock/bin/checktime.sh",
+     "exitmenu": true
+    },
+    {
+     "name": "Diagnostics",
+     "priority": 6,
+     "action": "/bin/sh",
+     "params": "/mnt/us/extensions/literaryclock/bin/diag.sh",
+     "exitmenu": true
+    }
+   ]
+  }
+ ]
+}

@@ -2,3 +2,5 @@
 node_modules/
 .DS_Store
 .dev.vars
+kindle/build/
+__pycache__/
