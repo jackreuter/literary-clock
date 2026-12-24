@@ -1,0 +1,213 @@
+# Quotes left off the Kindles, in full.
+# To allow one again, delete its whole entry. To block another, copy the layout:
+# the "match:" line is a few words from the quote, and any quote containing them is left off.
+
+========== SLUR ==========
+
+[00:00] Adventures of Huckleberry Finn - Mark Twain
+match: go in the nigger's cabin
+They will sneak down from northards, along the fence, at midnight exact, with a false key, and go in the nigger's cabin to get him.
+
+[22:00] Adventures of Huckleberry Finn - Mark Twain
+match: found out the nigger was gone
+Well, next day they found out the nigger was gone; they found out he hadn't ben seen sence ten o'clock the night the murder was done.
+
+[17:00] Vanity Fair - William Makepeace Thackeray
+match: Mr. Sambo
+The retreat from Leipsic made no difference in the number of meals Mr. Sambo took in the servants' hall; the allies poured into France, and the dinner-bell rang at five o'clock just as usual.
+
+[22:00] Great Expectations - Charles Dickens
+match: a Negress Slave
+It was ten o'clock at night before we ventured to creep in again, and then she asked Joe why he hadn't married a Negress Slave at once?
+
+[00:00] Lord Jim - Joseph Conrad
+match: thieving expedition
+A boat-load of Chinamen, bound, as likely as not, on some thieving expedition, fished out the officer of the King of Siam, and Jim turned up at about midnight on board my ship without a hat.
+
+[21:19] Money, Money, Money - Ed McBain
+match: The Jew had started playing
+The first movement of Mendelssohn's accursed violin concerto was about twelve and a half minutes long. The Jew had started playing it at nineteen minutes past nine.
+
+========== SUICIDE ==========
+
+[05:00] Cloud Atlas - David Mitchell
+match: Shot myself through the roof of my mouth
+Sixsmith, Shot myself through the roof of my mouth at five A.M. this morning with V.A.‘s Luger. But I saw you, my dear, dear fellow! How touched I am that you care so much! On the belfry’s lookout, yesterday, at sunset. Sheerest fluke you didn’t see me first.
+
+[04:57] A Death in Brazil: A Book of Omissions - Peter Robb
+match: she had shot herself
+The second said the same thing a few minutes before five, and mentioned eternity... I'm sure I'll meet you in the other world. Four minutes later she left a last, fleeting message: My love. Fernando. It's Suzana. Then, it seemed, she had shot herself.
+
+[05:00] Life Before Man - Margaret Atwood
+match: Sixty-two aspirin
+“I just took all the pills in the bathroom cabinet,” she says. “Sixty-two aspirin with codeine, twenty-four Valiums. I thought you might like to say goodbye.” “That was stupid, Martha,” Nate says. “Did you really?” “Wait and see,” she says, laughing. “Wait till five in the morning when you get to inspect the body.”
+
+[05:10] The Law and the Lady - Wilkie Collins
+match: relieve you of the wife whom you hate
+"Oh, my husband, I have done the deed which will relieve you of the wife whom you hate! I have taken the poison--all of it that was left in the paper packet, which was the first that I found. If this is not enough to kill me, I have more left in the bottle. Ten minutes past five."
+
+[06:27] White Teeth - Zadie Smith
+match: hoping the judgment would not be too heavy
+Early in the morning, late in the century, Cricklewood Broadway. At 0627 hours on January 1, 1975, Alfred Archibald Jones was dressed in corduroy and sat in a fume-filled Cavalier Musketeer Estate, facedown on the steering wheel, hoping the judgment would not be too heavy upon him.
+
+[23:22] The Midnight Library - Matt Haig
+match: a very good time to die
+It began to rain again, so she sat there with the blinds open, staring at the drops on the glass. The time was now twenty-two minutes past eleven. She knew only one thing with absolute certainty: she didn’t want to reach tomorrow. She stood up. She found a pen and a piece of paper. It was, she decided, a very good time to die.
+
+[14:43] Now: Zero - J.G. Ballard
+match: slashing his wrists
+Jacobson died at 2.43 pm the next day after slashing his wrists with a razor blade in the second cubicle from the left in the men's washroom on the third floor.
+
+[04:44] Golden Fleece - Robert J. Sawyer
+match: presumably committed suicide
+"At 0444 hours yesterday morning, the landing craft Orpheus was appropriated by Dr. Diana Chandler, twenty-seven, an astrophysicist from Toronto, Canada. Dr. Chandler, apparently disconsolate over the failure of her husband, Aaron Rossman, also twenty-seven, also of Toronto, to renew their recently expired two-year marriage contract, presumably committed suicide. Mr. Rossman is the Starcology's dock master."
+
+[03:01] Blink and We'll Miss It - Ginny Kochis
+match: lithium overdose
+Yesterday, at around three in the morning, I found my mother unresponsive on her bathroom floor. I’m a hero, they say, because I saved her from a lithium overdose. I’m not a hero. This is all my fault.
+
+[10:00] Real Life - Brandon Taylor
+match: If he jumps, he thinks
+If he jumps, he thinks, he will plummet, a slow sweep through empty space, a horrible way to die. He feels, momentarily, the heat of the impact, the ghostly wet of his skull collapsing. The illusion of weightlessness gives way. The elevator rebounds shut with a clang. It’s a little after ten a.m. on a Saturday.
+
+[16:00] Atomised - Michel Houellebecq
+match: committed suicide en masse
+Djerzinski arrived punctually at four o’clock. Desplechin had asked to see him. The case was intriguing. Certainly, it was common for a researcher to take a year’s sabbatical to work in Norway or Japan, or one of those sinister countries where middle aged people committed suicide en masse.
+
+[13:55] Vandover and the Brute - Frank Norris
+match: made up his mind to kill himself
+It was five minutes to two, and he made up his mind to kill himself when the clock struck the hour. He spent the intervening moments in arranging the details of the matter.
+
+[07:00] The Idiot - Fyodor Dostoyevsky
+match: Shot himself this morning
+"Shot himself this morning, at seven o'clock. A respected, eminent old man of seventy; and exactly point for point as she described it; a sum of money, a considerable sum of government money, missing!"
+
+[05:00] The Good Soldier - Ford Madox Ford
+match: determining influence in her suicide
+Anyhow, I am convinced that the sight of Mr Bagshawe and the thought that Mr Bagshawe - for she knew that unpleasant and toadlike personality - the thought that Mr Bagshawe would almost certainly reveal to me that he had caught her coming out of Jimmy's bedroom at five o'clock in the morning on the 4th of August, 1900 - that was the determining influence in her suicide.
+
+========== SEXUAL ABUSE ==========
+
+[14:15] Lolita - Vladimir Nabokov
+match: I had a date with her next day at 2.15
+I had a date with her next day at 2.15 P.M. In my own rooms, but it was less successful, she seemed to have grown less juvenile, more of a woman overnight.
+
+[01:00] The Monk - M.G. Lewis
+match: consummating his crime
+Matilda, who was well acquainted with the nature and effects of the soporific medicine, had computed that it would not cease to operate till one in the Morning. For that hour He waited with impatience. The Festival of St. Clare presented him with a favourable opportunity of consummating his crime.
+
+[01:58] The Monk - M.G. Lewis
+match: the lustful Monk
+It was almost two o’clock before the lustful Monk ventured to bend his steps towards Antonia’s dwelling. It has been already mentioned that the Abbey was at no great distance from the Strada di San Iago. He reached the House unobserved. Here He stopped, and hesitated for a moment.
+
+[08:25, 20:25] One Flew Over the Cuckoo’s Nest - Ken Kesey
+match: he used to watch his sister
+Eight-twenty-five some Acute mentions he used to watch his sister taking her bath; the three guys at the table with him fall over each other to see who gets to write it in the log book.
+
+[00:26] Bryant & May Off the Rails - Christopher Fowler
+match: Dagenham Girl Pipers
+"A Mr. Dutta from King's Cross called and told me you were on your way. He said you wanted to see the arrival of yesterday's 12.26 am. It'll take me a few minutes to cue up the footage. Our regular security bloke isn't here today; he's up before Haringey Magistrates' Court for gross indecency outside the headquarters of the Dagenham Girl Pipers."
+
+[22:17] I Never Gave My Consent - Holly Archer
+match: when Phil closed the door and turned out the light
+It was already seventeen minutes past ten when Phil closed the door and turned out the light on the landing, but I knew I couldn’t leave straight away.
+
+========== GORE ==========
+
+[04:26] If You Really Loved Me - Ann Rule
+match: two bullet wounds of entry in her chest
+At twenty-six minutes past four, she was pronounced dead. Cause of death, or rather manner of death, was apparent. There were two bullet wounds of entry in her chest.
+
+[01:00] Atomised - Michel Houellebecq
+match: mangled genitalia
+He didn’t know what was at the end of the chute. The opening was narrow (though large enough to take the canary). He dreamed that the chute opened onto vast garbage bins filled with old coffee filters, ravioli in tomato sauce and mangled genitalia. Huge worms, as big as the canary, armed with terrible beaks, would attack the body. Tear off the feet, rip out its intestines, burst the eyeballs. He woke up, trembling; it was only one o’clock. He swallowed three Xanax. So ended his first night of freedom.
+
+[23:44] Dead Famous - Ben Elton
+match: stabbed this girl in the neck
+"At eleven forty-four last night somebody stabbed this girl in the neck with a kitchen knife and immediately thereafter plunged the same knife through her skull, where it remained."
+
+[11:00] The Nameless Ones - John Connolly
+match: stabbed in the throat
+Baba Diop spent the final thirty-six hours of his life at Fleury-Mérogis. At 11 a.m. pm on the second day, he was stabbed in the throat with a sharpened comb while being led under escort to the governor’s office.
+
+[14:42] Project Cyclops - Thomas Hoover
+match: precisely between the eyes
+2:42 P.M. "No!" Cally screamed, but it was already too late. Before Chris Schneider even saw it coming, Ramirez shot him precisely between the eyes, neatly and without fanfare.
+
+[14:43] Project Cyclops - Thomas Hoover
+match: The bastards were killing hostages
+2:43 P.M. Vance watched the control room freeze as the body slumped to the floor, and he felt his fingers involuntarily bunch into a fist. The bastards were killing hostages already. They definitely were terrorists, right out of the textbook. Kill one, and frighten a thousand. Except they might not stop with one. He foresaw a long day. And night.
+
+[08:40] Pomegranate Soup - Marsha Mehran
+match: tanning bed turned torture chamber
+At 8:40 A.M. she was wheeled out on a stretcher headed for Mayo General Hospital, blistered and burned by a tanning bed turned torture chamber.
+
+[00:20, 12:20] Blind Willow, Sleeping Woman - Haruki Murakami
+match: body had basically been eaten up
+“But by the time he reached the top of the hill the woman’s body had basically been eaten up already by the flies, right?” my friend said. “In a sense,” his girlfriend replied. “In a sense being eaten by the flies makes it a sad story, doesn’t it?” my friend said. “Yes, I guess so,” she said after giving it some thought. “What do you think?” she asked me. “Sounds like a sad story to me,” I replied. It was twelve twenty when my cousin came back.
+
+========== EXPLICITLY SEXUAL ==========
+
+[09:25] The Forgotten Waltz - Anne Enright
+match: I wanted to fuck him until he wept
+A man I would cross the street to avoid at nine o'clock - by nine twenty-five I wanted to fuck him until he wept. My legs trembled with it. My voice floated out of my mouth when I opened it to speak. The glass wall of the meeting room was huge and suddenly too transparent.
+
+[03:00] Tropic of Cancer - Henry Miller
+match: a couple of trollops here
+And now it is three o’clock in the morning and we have a couple of trollops here who are doing somersaults on the bare floor. Fillmore is walking around naked with a goblet in his hand, and that paunch of his is drumtight, hard as a fistula.
+
+[10:00, 22:00] Tropic of Cancer - Henry Miller
+match: her boobies in her hands
+Anyway, when he looked at his watch again it was ten o’clock. At ten o’clock she was lying on the divan with her boobies in her hands. That’s the way he gives it to me—in driblets.
+
+[17:00] Tropic of Cancer - Henry Miller
+match: to f*** her Tuesday
+“But how did it end?” I interrupt. “That’s just it . . . it didn’t end. I promised to see her Tuesday around five o’clock. That’s bad, you know! There were lines in her face which will look much worse in daylight. I suppose she wants me to f*** her Tuesday.”
+
+[17:00] Tropic of Cancer - Henry Miller
+match: to fuck her Tuesday
+“But how did it end?” I interrupt. “That’s just it . . . it didn’t end. I promised to see her Tuesday around five o’clock. That’s bad, you know! There were lines in her face which will look much worse in daylight. I suppose she wants me to fuck her Tuesday.”
+
+[15:00] Achates McNeil - T.C. Boyle
+match: masturbatory dalliance
+I had a three o’clock class in psychology, the first meeting of the semester, and I suspected I was going to miss it. I was right. Victoria made a real ritual of the whole thing, clothes coming off with the masturbatory dalliance of a strip show, the covers rolling back periodically to show this patch of flesh or that, strategically revealed.
+
+[03:10] Love Again - Philip Larkin
+match: wanking at ten past three
+Love again; wanking at ten past three
+
+[05:26] 101 Reykjavik - Hallgrímur Helgason
+match: bump number 1,970
+I think this is actually bump number 1,970. And the boy keeps plugging away at the same speed. There isn’t a sound from them. Not a moan. Poor them. Poor me. I look at the clock. 05:26.
+
+[06:00, 18:00] Cloud Atlas - David Mitchell
+match: Narnian-sized lamppost
+Ursula invites me into the wardrobe. “You haven’t aged a day, Timbo, and neither has this snaky fellow!” Her furry fawn rubs up against my Narnian-sized lamppost and mothballs . . . but then, as ever, I awoke, my swollen appendage as welcome as a swollen appendix, and as useful. Six o’clock. The heating systems composed works in the style of John Cage. Chillblains burned my toe knuckles. I thought about Christmases gone, so many more gone than lay ahead.
+
+[21:01] Reprieve - James Han Mattson
+match: They’d have sex all night
+He figured he’d start her out with an exceptionally American meal: cheeseburgers, fries, potato salad, Coke. He’d get a pie for dessert: apple. He’d top it off with ice cream and watch as she squirmed and squealed. When she finished, he’d lift her from her chair, carry her to the bedroom, kiss every inch. They’d have sex all night, and this time, he wouldn’t pay. He looked at his watch—9:01 P.M.
+
+[21:01] Reprieve - James Han Mattson
+match: They'd have sex all night
+He figured he'd start her out with an exceptionally American meal: cheeseburgers, fries, potato salad, Coke. He'd get a pie for dessert: apple. He'd top it off with ice cream and watch as she squirmed and squealed. When she finished, he'd lift her from her chair, carry her to the bedroom, kiss every inch. They'd have sex all night, and this time, he wouldn't pay. He looked at his watch-9:01 P.M.
+
+[23:26] American Gods - Neil Gaiman
+match: her breasts pulled up
+Los Angeles. 11:26 p.m. In a dark red room- the color of the walls is close to that of raw liver- is a tall woman dressed cartoonishly in too-tight silk shorts, her breasts pulled up and pressed forward by the yellow blouse tied beneath them.
+
+[10:10] Kitchens of the Great Midwest - J. Ryan Stradal
+match: up the glory hole
+10:10 A.M. To Braque, the Humanities dorm was like an icicle up the glory hole. She’d put it down as her fifth choice of five. Only after getting to school did she learn that anyone who’d put it down as any choice got stuck there.
+
+[13:56] Kitchens of the Great Midwest - J. Ryan Stradal
+match: her cooze of a roommate
+1:56 P.M. Happily, Katelyn was out of the dorm room, off doing whatever the hell she did on campus, so Braque could type her computer passwords for Eva without worrying about her cooze of a roommate getting them.
+
+[03:17] The Goldfinch - Donna Tartt
+match: Some whore.
+The two of us sat there, listening—Boris more intently than me. “Who’s that with him then?” I said. “Some whore.” He listened for a moment, brow furrowed, his profile sharp in the moonlight, and then lay back down. “Two of them.” I rolled over, and checked my iPod. It was 3:17 in the morning.
+
+[02:29] Scandalous - Laura D
+match: blandly over the tops of my breasts
+I carry on with my little performance, running my hands blandly over the tops of my breasts. I glance furtively at my watch which is still on my wrist. It's twenty-nine minutes past two. Only half an hour to go.
